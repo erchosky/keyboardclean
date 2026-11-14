@@ -1,6 +1,6 @@
 # Kyboardclean
 
-Para pasarle el paño al teclado y al trackpad del Mac sin acabar escribiendo un testamento o haciendo clic donde no toca. Kyboardclean activa un modo limpieza que bloquea los eventos compatibles de teclado y ratón durante un rato.
+Quería limpiar el teclado y el trackpad del Mac sin terminar escribiendo cualquier cosa o haciendo clic donde no toca. Para eso está **Kyboardclean**: activa durante un rato un modo limpieza que bloquea los eventos compatibles de teclado y ratón.
 
 Tiene temporizador y varias formas de salir. macOS pone sus límites y están explicados más abajo, así que empieza con una sesión corta.
 
