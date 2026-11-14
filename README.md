@@ -1,12 +1,14 @@
 # Kyboardclean
 
-Quería limpiar el teclado y el trackpad del Mac sin terminar escribiendo cualquier cosa o haciendo clic donde no toca. Para eso está **Kyboardclean**: activa durante un rato un modo limpieza que bloquea los eventos compatibles de teclado y ratón.
+Una aplicación nativa para limpiar el teclado y el trackpad del Mac mientras bloquea los eventos de entrada compatibles con macOS.
 
-Tiene temporizador y varias formas de salir. macOS pone sus límites y están explicados más abajo, así que empieza con una sesión corta.
+Incluye temporizador y varias vías de salida. Conviene empezar con una sesión corta y revisar los permisos y límites del bloqueo antes de usarla.
 
-Sí, se llama **Kyboardclean**. El nombre es ese, tal cual.
+[Funciones principales](#funciones-principales) · [Privacidad y límites del bloqueo](#privacidad-y-límites-del-bloqueo) · [Compatibilidad](#compatibilidad) · [Idioma y ajustes](#idioma-y-ajustes) · [Abrir el proyecto en Xcode](#abrir-el-proyecto-en-xcode) · [Sonidos opcionales](#sonidos-opcionales)
 
-## Qué trae
+---
+
+## Funciones principales
 
 - Muestra una ventana de control sencilla en SwiftUI.
 - Inicia un overlay de limpieza a pantalla completa en todas las pantallas detectadas por AppKit.
@@ -188,11 +190,11 @@ Si falta el permiso:
 
 Para revocar el permiso, abre Ajustes del Sistema > Privacidad y seguridad > Accesibilidad, desactiva Kyboardclean o elimínala de la lista con el botón menos. Después cierra y vuelve a abrir la app para confirmar el estado.
 
-## Input Monitoring
+## Monitorización de entrada
 
 Kyboardclean no solicita explícitamente Input Monitoring y no usa APIs para convertir o leer texto escrito. Accesibilidad es el permiso necesario para el comportamiento de `CGEventTap` implementado aquí. Las solicitudes de privacidad de macOS pueden variar según la versión del sistema y la política local; si macOS muestra un aviso adicional de Input Monitoring, concédelo solo si confías en la app compilada localmente.
 
-## Secure Event Input
+## Entrada segura de macOS
 
 macOS puede activar Secure Event Input cuando hay campos de contraseña o apps sensibles abiertas. Cuando Secure Event Input está activo, macOS puede dejar de entregar teclas a `CGEventTap`.
 
@@ -264,7 +266,7 @@ No empieces la primera prueba con modo infinito ni con una sesión larga.
 13. Confirmar privacidad. Esperado: no hay APIs de red, telemetría, logs de teclado ni historial de teclas.
 14. Activar un campo de contraseña o app que active Secure Event Input. Esperado: el modo limpieza no empieza o se detiene si ya estaba activo.
 
-## Los peros de macOS
+## Limitaciones de macOS
 
 - La app se distribuye fuera de App Store y no está sandboxed.
 - Accesibilidad es el permiso necesario para este comportamiento con `CGEventTap`.
