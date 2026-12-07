@@ -13,6 +13,10 @@ Incluye temporizador y varias vías de salida. Conviene empezar con una sesión 
 
 ---
 
+## Por dónde empezaría
+
+Si es la primera vez que la abres, yo probaría con el temporizador más corto y tendría a mano el atajo de salida. Más abajo cuento qué permite bloquear macOS, qué permisos necesita la app y cómo volver a usar el teclado y el trackpad.
+
 ## Funciones principales
 
 - Muestra una ventana de control sencilla en SwiftUI.
