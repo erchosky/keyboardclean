@@ -1,5 +1,10 @@
 # Kyboardclean
 
+Esto viene de algo bastante simple: quieres limpiar el teclado del Mac y acabas pulsando teclas, abriendo ventanas y haciendo clic en cosas sin querer. Con KeyboardClean activas un modo de limpieza temporal para que el teclado y el trackpad no estén haciendo de las suyas mientras los limpias.
+
+Tiene temporizador, atajos para salir, sonidos opcionales y acceso desde la barra de menús. Hay varios mecanismos para recuperar el control y el bloqueo tiene las limitaciones propias de macOS.
+
+
 Una aplicación nativa para limpiar el teclado y el trackpad del Mac mientras bloquea los eventos de entrada compatibles con macOS.
 
 Incluye temporizador y varias vías de salida. Conviene empezar con una sesión corta y revisar los permisos y límites del bloqueo antes de usarla.
