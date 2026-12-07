@@ -17,6 +17,17 @@ Incluye temporizador y varias vías de salida. Conviene empezar con una sesión 
 
 Si es la primera vez que la abres, yo probaría con el temporizador más corto y tendría a mano el atajo de salida. Más abajo cuento qué permite bloquear macOS, qué permisos necesita la app y cómo volver a usar el teclado y el trackpad.
 
+## Cómo se ve
+
+Abrí la copia instalada en macOS para mostrar el temporizador y los dos temas. Las capturas son de la pantalla principal y los ajustes generales.
+
+![Pantalla principal](docs/demo/keyboard-01-inicio.webp)
+
+- [Pantalla principal](docs/demo/keyboard-01-inicio.webp)
+- [Temporizador de 30 segundos](docs/demo/keyboard-02-temporizador.webp)
+- [Ajustes en tema claro](docs/demo/keyboard-03-ajustes-claro.webp)
+- [Ajustes en tema oscuro](docs/demo/keyboard-04-ajustes-oscuro.webp)
+
 ## Funciones principales
 
 - Muestra una ventana de control sencilla en SwiftUI.
