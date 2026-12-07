@@ -19,7 +19,7 @@ Si es la primera vez que la abres, yo probaría con el temporizador más corto y
 
 ## Cómo se ve
 
-Abrí la copia instalada en macOS para mostrar el temporizador y los dos temas. Las capturas son de la pantalla principal y los ajustes generales.
+Abrí la versión instalada 1.0 para mostrar el temporizador y los dos temas. El proyecto de Xcode del repositorio declara la versión 1.1. Las capturas son de la pantalla principal y los ajustes generales.
 
 ![Pantalla principal](docs/demo/keyboard-01-inicio.webp)
 
